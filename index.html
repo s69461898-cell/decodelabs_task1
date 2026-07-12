@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Project 1 | Modern Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Overlay -->
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-circle">FS</div>
+
+            <h2>Project 1</h2>
+
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="#dashboard" class="nav-link active">
+                Dashboard
+            </a>
+
+            <a href="#analytics" class="nav-link">
+                Analytics
+            </a>
+
+            <a href="#projects" class="nav-link">
+                Projects
+            </a>
+
+            <a href="#team" class="nav-link">
+                Team
+            </a>
+
+            <a href="#settings" class="nav-link">
+                Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <p>
+                Modern Full Stack UI
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Wrapper -->
+
+    <div class="wrapper">
+
+        <!-- Header -->
+
+        <header class="top-header">
+
+            <button class="hamburger" id="menuBtn">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <h1>
+                Dashboard
+            </h1>
+
+            <div class="header-right">
+
+                <button class="theme-btn" id="themeBtn">
+                    🌙
+                </button>
+
+                <button class="action-btn" id="actionBtn">
+                    Launch
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Main -->
+
+        <main>
+
+            <!-- Hero -->
+
+            <section class="hero" id="dashboard">
+
+                <article class="hero-content">
+
+                    <span class="badge">
+                        2026 Interface
+                    </span>
+
+                    <h2>
+
+                        Build Premium Modern Experiences
+
+                    </h2>
+
+                    <p>
+
+                        Production-ready dashboard crafted with Semantic HTML5,
+                        Advanced CSS3 and Pure Vanilla JavaScript.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <button class="primary-btn">
+
+                            Explore
+
+                        </button>
+
+                        <button class="secondary-btn">
+
+                            Learn More
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Stats -->
+
+            <section class="stats-grid">
+
+                <article class="card">
+
+                    <h3>Users</h3>
+
+                    <span>18,240</span>
+
+                    <p>+18% this month</p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Revenue</h3>
+
+                    <span>$98K</span>
+
+                    <p>Monthly Growth</p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Projects</h3>
+
+                    <span>128</span>
+
+                    <p>Running Tasks</p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Performance</h3>
+
+                    <span>96%</span>
+
+                    <p>Server Health</p>
+
+                </article>
+
+            </section>
+
+            <!-- Analytics -->
+
+            <section id="analytics" class="content-grid">
+
+                <article class="large-card">
+
+                    <h2>
+
+                        Analytics Overview
+
+                    </h2>
+
+                    <p>
+
+                        Beautiful responsive layout using CSS Grid.
+
+                    </p>
+
+                    <div class="chart-placeholder">
+
+                        Chart Area
+
+                    </div>
+
+                </article>
+
+                <article class="small-card">
+
+                    <h3>
+
+                        Conversion
+
+                    </h3>
+
+                    <p>
+
+                        78%
+
+                    </p>
+
+                </article>
+
+                <article class="small-card">
+
+                    <h3>
+
+                        Engagement
+
+                    </h3>
+
+                    <p>
+
+                        91%
+
+                    </p>
+
+                </article>
+
+            </section>
+
+            <!-- Projects -->
+
+            <section id="projects">
+
+                <h2 class="section-title">
+
+                    Active Projects
+
+                </h2>
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+
+                        <h3>
+
+                            AI Dashboard
+
+                        </h3>
+
+                        <p>
+
+                            Responsive enterprise dashboard.
+
+                        </p>
+
+                        <button>
+
+                            Details
+
+                        </button>
+
+                    </article>
+
+                    <article class="project-card">
+
+                        <h3>
+
+                            CRM System
+
+                        </h3>
+
+                        <p>
+
+                            Customer management interface.
+
+                        </p>
+
+                        <button>
+
+                            Details
+
+                        </button>
+
+                    </article>
+
+                    <article class="project-card">
+
+                        <h3>
+
+                            E-Commerce
+
+                        </h3>
+
+                        <p>
+
+                            Shopping platform UI.
+
+                        </p>
+
+                        <button>
+
+                            Details
+
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Team -->
+
+            <section id="team">
+
+                <h2 class="section-title">
+
+                    Team Members
+
+                </h2>
+
+                <div class="team-grid">
+
+                    <article class="member-card">
+
+                        <div class="avatar">
+                            A
+                        </div>
+
+                        <h3>
+
+                            Alex
+
+                        </h3>
+
+                        <p>
+
+                            Frontend Engineer
+
+                        </p>
+
+                    </article>
+
+                    <article class="member-card">
+
+                        <div class="avatar">
+                            S
+                        </div>
+
+                        <h3>
+
+                            Sarah
+
+                        </h3>
+
+                        <p>
+
+                            UI Designer
+
+                        </p>
+
+                    </article>
+
+                    <article class="member-card">
+
+                        <div class="avatar">
+                            D
+                        </div>
+
+                        <h3>
+
+                            David
+
+                        </h3>
+
+                        <p>
+
+                            Backend Developer
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Settings -->
+
+            <section id="settings">
+
+                <h2 class="section-title">
+
+                    Settings
+
+                </h2>
+
+                <article class="settings-card">
+
+                    <div>
+
+                        <h3>
+
+                            Dark Mode
+
+                        </h3>
+
+                        <p>
+
+                            Toggle Theme Anytime
+
+                        </p>
+
+                    </div>
+
+                    <button id="settingsTheme">
+
+                        Toggle
+
+                    </button>
+
+                </article>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+
+                © 2026 Full Stack Project 1
+
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- Modal -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal">
+
+                ×
+
+            </button>
+
+            <h2>
+
+                Welcome 👋
+
+            </h2>
+
+            <p>
+
+                Your action was completed successfully.
+
+            </p>
+
+            <button id="closeBtn">
+
+                Continue
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
